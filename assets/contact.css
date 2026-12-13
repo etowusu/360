@@ -1,0 +1,371 @@
+/* ==========================================================================
+   360 SECURITY COMPANY LIMITED - CONTACT PAGE STYLESHEET
+   Pairs with assets/style.css
+   Rules:
+   - Pure Black: #000000 and Pure White: #ffffff ONLY
+   - Accents: #b91c1c (crimson), #d4af37 (gold), #f9f7f7 (soft tint)
+   - Fonts: 'Poppins' (headings), 'Helvetica' (body)
+   - Font Sizes: Strictly rem units
+   - Border Radius: 12px
+   - Mobile Cards: 2 cards per row on mobile
+   ========================================================================== */
+
+.contact-page {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Contact Hero */
+.contact-hero {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    min-height: 54vh;
+    background-size: cover;
+    background-position: center;
+    background-color: #000000;
+    display: flex;
+    align-items: flex-end;
+    padding: 7.5rem 0 3.5rem;
+}
+
+.contact-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.65) 0%,
+        rgba(0, 0, 0, 0.85) 100%
+    );
+}
+
+.contact-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.contact-kicker {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #d4af37;
+    margin-bottom: 0.6rem;
+}
+
+.contact-hero-title {
+    color: #ffffff;
+    font-size: 2.65rem;
+    font-weight: 800;
+    margin-bottom: 0.85rem;
+}
+
+.contact-hero-subtitle {
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    max-width: 600px;
+}
+
+/* Branches & Contact Cards */
+.contact-branches {
+    background-color: #f9f7f7;
+}
+
+.branches-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    min-width: 0;
+}
+
+.branch-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    max-width: 100%;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.branch-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    border-color: #000000;
+}
+
+.branch-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.branch-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background-color: #f9f7f7;
+    color: #b91c1c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.branch-tag {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #000000;
+    background-color: #f9f7f7;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    padding: 0.22rem 0.55rem;
+    border-radius: 12px;
+}
+
+.branch-name {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0.5rem;
+}
+
+.branch-detail {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    color: #000000;
+    margin-bottom: 0.45rem;
+    overflow-wrap: break-word;
+}
+
+.branch-detail a:hover {
+    color: #b91c1c;
+    text-decoration: underline;
+}
+
+.branch-btn {
+    margin-top: auto;
+    padding-top: 0.7rem;
+    width: 100%;
+    text-align: center;
+    padding: 0.7rem 0.85rem;
+    font-size: 0.82rem;
+}
+
+/* Map & WhatsApp Inquiry Section */
+.map-inquiry-section {
+    background-color: #ffffff;
+}
+
+.map-inquiry-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 2.5rem;
+    align-items: start;
+    width: 100%;
+    min-width: 0;
+}
+
+.inquiry-box,
+.map-box {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.inquiry-intro,
+.map-intro {
+    font-size: 0.92rem;
+    line-height: 1.55;
+    margin-bottom: 1.35rem;
+    color: #000000;
+}
+
+.inquiry-box {
+    background-color: #f9f7f7;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 1.75rem;
+}
+
+/* Honeypot Field */
+.hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.form-group {
+    margin-bottom: 1.1rem;
+}
+
+.form-group label {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.75rem 0.9rem;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 0.9rem;
+    color: #000000;
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    border-radius: 12px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #000000;
+}
+
+.form-feedback {
+    font-size: 0.84rem;
+    min-height: 1.2rem;
+    margin-bottom: 0.75rem;
+    color: #000000;
+}
+
+.form-feedback.is-error {
+    color: #b91c1c;
+    font-weight: 600;
+}
+
+.form-submit-btn {
+    width: 100%;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.form-submit-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Google Map Frame */
+.map-frame-wrapper {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    aspect-ratio: 4 / 3;
+    min-height: 360px;
+}
+
+.map-frame-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+/* Tablet Responsiveness */
+@media (max-width: 992px) {
+    .contact-hero-title {
+        font-size: 2.15rem;
+    }
+
+    .branches-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+    }
+
+    .map-inquiry-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+/* Mobile Responsiveness: 2 branch cards per row */
+@media (max-width: 768px) {
+    .contact-hero {
+        min-height: 48vh;
+        padding: 6.5rem 0 2.5rem;
+    }
+
+    .contact-hero-title {
+        font-size: 1.75rem;
+    }
+
+    .contact-hero-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .branches-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+    }
+
+    .branch-card {
+        padding: 0.9rem;
+    }
+
+    .branch-card-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.4rem;
+        margin-bottom: 0.7rem;
+    }
+
+    .branch-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 1.05rem;
+    }
+
+    .branch-tag {
+        font-size: 0.62rem;
+        padding: 0.18rem 0.45rem;
+    }
+
+    .branch-name {
+        font-size: 0.95rem;
+        margin-bottom: 0.35rem;
+    }
+
+    .branch-detail {
+        font-size: 0.76rem;
+        line-height: 1.4;
+        margin-bottom: 0.35rem;
+    }
+
+    .branch-btn {
+        padding: 0.6rem 0.5rem;
+        font-size: 0.74rem;
+    }
+
+    .inquiry-box {
+        padding: 1.25rem;
+    }
+
+    .map-frame-wrapper {
+        min-height: 280px;
+    }
+}

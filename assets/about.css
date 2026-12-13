@@ -1,0 +1,275 @@
+/* ==========================================================================
+   360 SECURITY COMPANY LIMITED - ABOUT PAGE STYLESHEET
+   Pairs with assets/style.css
+   Rules:
+   - Pure Black: #000000 and Pure White: #ffffff ONLY
+   - Accents: #b91c1c (crimson), #d4af37 (gold), #f9f7f7 (soft tint)
+   - Fonts: 'Poppins' (headings), 'Helvetica' (body)
+   - Font Sizes: Strictly rem units
+   - Border Radius: 12px
+   - Mobile Cards: 2 cards per row on mobile
+   ========================================================================== */
+
+.about-page {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Hero Banner */
+.about-page-hero {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    min-height: 54vh;
+    background-size: cover;
+    background-position: center;
+    background-color: #000000;
+    display: flex;
+    align-items: flex-end;
+    padding: 7.5rem 0 3.5rem;
+}
+
+.about-page-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0.65) 0%,
+        rgba(0, 0, 0, 0.85) 100%
+    );
+}
+
+.about-page-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 720px;
+}
+
+.about-kicker {
+    display: inline-block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #d4af37;
+    margin-bottom: 0.6rem;
+}
+
+.about-page-hero-title {
+    color: #ffffff;
+    font-size: 2.65rem;
+    font-weight: 800;
+    margin-bottom: 0.85rem;
+}
+
+.about-page-hero-subtitle {
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    max-width: 600px;
+}
+
+/* Story Section */
+.about-story-section {
+    background-color: #ffffff;
+}
+
+.about-story-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3rem;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+}
+
+.about-story-copy,
+.about-story-media {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.about-story-copy .title-underline {
+    margin-bottom: 1.5rem;
+}
+
+.about-story-copy p {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    margin-bottom: 1rem;
+    color: #000000;
+}
+
+.about-story-btn {
+    margin-top: 0.5rem;
+}
+
+.about-story-media {
+    display: flex;
+    justify-content: center;
+}
+
+.about-story-image {
+    width: 100%;
+    max-width: 460px;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Core Pillars Section */
+.about-pillars-section {
+    background-color: #f9f7f7;
+}
+
+.pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    min-width: 0;
+}
+
+.pillar-card {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    max-width: 100%;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.pillar-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+    border-color: #000000;
+}
+
+.pillar-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.pillar-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background-color: #f9f7f7;
+    color: #b91c1c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.pillar-badge {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.68rem;
+    font-weight: 700;
+    color: #000000;
+    background-color: #f9f7f7;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    padding: 0.22rem 0.55rem;
+    border-radius: 12px;
+}
+
+.pillar-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0.5rem;
+}
+
+.pillar-desc {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: #000000;
+}
+
+/* Tablet Responsiveness */
+@media (max-width: 992px) {
+    .about-page-hero-title {
+        font-size: 2.15rem;
+    }
+
+    .about-story-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .about-story-image {
+        height: 380px;
+    }
+
+    .pillars-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+    }
+}
+
+/* Mobile Responsiveness: 2 pillar cards per row */
+@media (max-width: 768px) {
+    .about-page-hero {
+        min-height: 48vh;
+        padding: 6.5rem 0 2.5rem;
+    }
+
+    .about-page-hero-title {
+        font-size: 1.75rem;
+    }
+
+    .about-page-hero-subtitle {
+        font-size: 0.9rem;
+    }
+
+    .about-story-image {
+        height: 320px;
+    }
+
+    .pillars-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+    }
+
+    .pillar-card {
+        padding: 0.9rem;
+    }
+
+    .pillar-card-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.4rem;
+        margin-bottom: 0.7rem;
+    }
+
+    .pillar-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 1.05rem;
+    }
+
+    .pillar-badge {
+        font-size: 0.62rem;
+        padding: 0.18rem 0.45rem;
+    }
+
+    .pillar-title {
+        font-size: 0.95rem;
+        margin-bottom: 0.35rem;
+    }
+
+    .pillar-desc {
+        font-size: 0.78rem;
+        line-height: 1.45;
+    }
+}
